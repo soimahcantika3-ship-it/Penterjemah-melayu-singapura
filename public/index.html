@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087f5b">
+  <title>Penterjemah Melayu Singapura</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="flag">🇸🇬</div>
+      <div><h1>Penterjemah Melayu Singapura</h1><p>Terjemahan natural untuk perbualan harian</p></div>
+    </header>
+
+    <section class="panel">
+      <label for="mode">Arah terjemahan</label>
+      <select id="mode">
+        <option value="id-ms">Indonesia → Melayu Singapura</option>
+        <option value="ms-id">Melayu Singapura → Indonesia</option>
+      </select>
+
+      <label for="style">Gaya bahasa</label>
+      <select id="style">
+        <option value="whatsapp">Santai / WhatsApp</option>
+        <option value="polite">Sopan dan mesra</option>
+        <option value="formal">Formal</option>
+      </select>
+
+      <label for="source">Teks yang mahu diterjemahkan</label>
+      <textarea id="source" rows="6" placeholder="Taip atau tampal ayat di sini..."></textarea>
+      <div class="actions">
+        <button id="translate">Terjemahkan</button>
+        <button id="clear" class="secondary">Padam</button>
+      </div>
+      <p id="status" role="status"></p>
+
+      <label for="result">Hasil terjemahan</label>
+      <textarea id="result" rows="6" readonly placeholder="Hasil terjemahan akan muncul di sini..."></textarea>
+      <button id="copy" class="secondary full">Salin hasil</button>
+    </section>
+
+    <section class="tips">
+      <h2>Contoh perkataan Melayu Singapura</h2>
+      <div class="chips">
+        <span>tak = tidak</span><span>nak = mau</span><span>dah = sudah</span>
+        <span>boleh = bisa</span><span>sekejap = sebentar</span><span>macam mana = bagaimana</span>
+      </div>
+      <p>Nota: Ejaan santai seperti “camne” atau “takpe” sesuai untuk mesej tidak rasmi. Untuk urusan sopan, gunakan ejaan penuh.</p>
+    </section>
+    <footer>Terjemahan AI memerlukan sambungan internet dan kunci API yang dipasang pada pelayan.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
